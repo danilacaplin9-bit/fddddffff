@@ -1,0 +1,10 @@
+{
+    "geode": "6.0.0",
+    "gd": { "android": "2.2091" },
+    "id": "player.editor-layout",
+    "name": "Editor Layout",
+    "version": "v1.1.0",
+    "developer": "player",
+    "description": "Move and resize the editor interface",
+    "dependencies": { "geode.node-ids": ">=v1.23.3" }
+}
